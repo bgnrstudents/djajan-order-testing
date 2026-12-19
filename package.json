@@ -6,14 +6,16 @@
   "directories": {
     "test": "tests"
   },
- "scripts": {
+  "scripts": {
     "lint": "eslint src/ tests/",
     "format:check": "prettier --check \"src/**/*.js\" \"tests/**/*.js\"",
     "test": "jest",
     "test:ci": "jest --coverage --ci"
   },
   "jest": {
-    "collectCoverageFrom": ["src/**/*.js"],
+    "collectCoverageFrom": [
+      "src/**/*.js"
+    ],
     "coverageThreshold": {
       "global": {
         "branches": 80,

@@ -1,5 +1,8 @@
 module.exports = [
   {
+    ignores: ['coverage/**', 'node_modules/**'],
+  },
+  {
     files: ['src/**/*.js', 'tests/**/*.js'],
     languageOptions: {
       ecmaVersion: 2022,
